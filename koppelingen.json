@@ -22,9 +22,645 @@
   "the-pharaoh-under-the-front-yard": "The Pharaoh Under the Front Yard: the full film and all sources",
   "pied-piper-hamelin": "The Pied Piper: What Happened to Hamelin's Children? The full film and all sources",
   "under-jonahs-tomb": "Under Jonah's Tomb: the full film and all sources",
-  "what-lies-beneath-hagia-sophia": "What Lies Beneath Hagia Sophia: the full film and all sources"
+  "what-lies-beneath-hagia-sophia": "What Lies Beneath Hagia Sophia: the full film and all sources",
+  "the-night-185000-soldiers-died": "The Night 185,000 Soldiers Died: The Bible vs. Assyria's Own Records",
+  "who-was-the-pharaoh-of-the-exodus": "Who Was the Pharaoh of the Exodus? The Clues in Egypt",
+  "who-killed-james-starkey": "Who Killed James Starkey? The Archaeologist of Lachish",
+  "lost-pages-of-pauls-letters": "42 Lost Pages of Paul's Letters, Read From Ghost Ink",
+  "the-tabernacle-at-shiloh": "Did They Find the Tabernacle at Shiloh? The 2026 Discovery"
  },
  "items": [
+  {
+   "match": "night 185,000 soldiers died",
+   "film_id": "the-night-185000-soldiers-died",
+   "duration": "9 MIN",
+   "claim": "In 701 BC Sennacherib of Assyria marched on Judah. The Bible says an angel struck down 185,000 of his soldiers in one night. Sennacherib's own prism boasts of 46 cities taken and Hezekiah shut up 'like a bird in a cage', but never says Jerusalem fell.",
+   "sources": [
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=2+Kings+18-19%3B+Isaiah+36-37%3B+2+Chronicles+32&version=NIV",
+     "title": "2 Kings 18–19; Isaiah 36–37; 2 Chronicles 32",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "museum",
+     "url": "https://www.britishmuseum.org/explore/highlights/highlight_objects/me/t/the_taylor_prism.aspx",
+     "title": "The Taylor Prism (annals of Sennacherib)",
+     "publisher": "British Museum"
+    },
+    {
+     "type": "primary",
+     "url": "https://cojs.org/hezekiah-s_defeat-_the_annals_of_sennacherib_on_the_taylor-_jerusalem-_and_oriental_institute_prisms-_700_bce/",
+     "title": "Hezekiah's defeat: the annals of Sennacherib (translation)",
+     "publisher": "Center for Online Judaic Studies"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Sennacherib%27s_Annals",
+     "title": "Sennacherib's Annals",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+2.141",
+     "title": "Herodotus, Histories 2.141 (the mice)",
+     "publisher": "Perseus Digital Library"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-1-from-nabu-nasir-to-samas-suma-ukin/abc-1.ii",
+     "title": "Babylonian Chronicle ABC 1 (murder of Sennacherib, 681 BC)",
+     "publisher": "Livius.org"
+    },
+    {
+     "type": "press",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/the_assassination_of_sennacherib/",
+     "title": "The assassination of Sennacherib",
+     "publisher": "Biblical Archaeology Society"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos and paintings: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Full credit list per image in the video description."
+    }
+   ]
+  },
+  {
+   "match": "185,000 soldiers dead in one night",
+   "film": "the-night-185000-soldiers-died",
+   "claim": "The Bible says an angel killed 185,000 Assyrian soldiers in one night (2 Kings 19:35). Sennacherib's own prism never says Jerusalem fell.",
+   "sources": [
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=2+Kings+19%3A35-37&version=NIV",
+     "title": "2 Kings 19:35–37",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "museum",
+     "url": "https://www.britishmuseum.org/explore/highlights/highlight_objects/me/t/the_taylor_prism.aspx",
+     "title": "The Taylor Prism (annals of Sennacherib)",
+     "publisher": "British Museum"
+    },
+    {
+     "type": "primary",
+     "url": "https://cojs.org/hezekiah-s_defeat-_the_annals_of_sennacherib_on_the_taylor-_jerusalem-_and_oriental_institute_prisms-_700_bce/",
+     "title": "Hezekiah's defeat: the annals of Sennacherib (translation)",
+     "publisher": "Center for Online Judaic Studies"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+2.141",
+     "title": "Herodotus, Histories 2.141 (the mice)",
+     "publisher": "Perseus Digital Library"
+    }
+   ]
+  },
+  {
+   "match": "hezekiah's tunnel: dug from both ends",
+   "film": "the-night-185000-soldiers-died",
+   "claim": "A tunnel of about 533 meters under Jerusalem. The Siloam Inscription, found in 1880, says two teams dug from opposite ends and met.",
+   "sources": [
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=2+Kings+20%3A20%3B+2+Chronicles+32%3A30&version=NIV",
+     "title": "2 Kings 20:20; 2 Chronicles 32:30",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Siloam_inscription",
+     "title": "Siloam Inscription (Istanbul Archaeology Museums)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Siloam_tunnel",
+     "title": "Hezekiah's Tunnel",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "match": "threatened jerusalem was murdered by his sons",
+   "film": "the-night-185000-soldiers-died",
+   "claim": "The Bible says Sennacherib was killed by his sons (2 Kings 19:37). A Babylonian chronicle says he was killed by his son in a rebellion in 681 BC.",
+   "sources": [
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=2+Kings+19%3A37&version=NIV",
+     "title": "2 Kings 19:37",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-1-from-nabu-nasir-to-samas-suma-ukin/abc-1.ii",
+     "title": "Babylonian Chronicle ABC 1 (murder of Sennacherib, 681 BC)",
+     "publisher": "Livius.org"
+    },
+    {
+     "type": "press",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-near-eastern-world/the_assassination_of_sennacherib/",
+     "title": "The assassination of Sennacherib",
+     "publisher": "Biblical Archaeology Society"
+    }
+   ]
+  },
+  {
+   "match": "who was the pharaoh of the exodus",
+   "film_id": "who-was-the-pharaoh-of-the-exodus",
+   "duration": "8 MIN",
+   "claim": "The Bible never names the pharaoh. Ramesses II is the famous candidate because of Pi-Ramesses and Exodus 1:11, but the Bible's own timeline (1 Kings 6:1) points to about 1446 BC. The Merneptah Stele shows Israel in Canaan by about 1208 BC.",
+   "sources": [
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3B+Genesis+47%3A11%3B+1+Kings+6%3A1&version=NIV",
+     "title": "Exodus 1; Genesis 47:11; 1 Kings 6:1",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "press",
+     "url": "https://english.ahram.org.eg/News/578928.aspx",
+     "title": "Egypt discovers remains of two colossal statues of Ramses II (13 Oct 2026)",
+     "publisher": "Ahram Online"
+    },
+    {
+     "type": "press",
+     "url": "https://archaeology.org/news/2026/10/16/fragments-of-colossal-statues-uncovered-in-northern-egypt/",
+     "title": "Fragments of colossal statues uncovered in northern Egypt (16 Oct 2026)",
+     "publisher": "Archaeology Magazine"
+    },
+    {
+     "type": "press",
+     "url": "https://archaeology.org/news/2026/04/23/monumental-statue-unearthed-in-northern-egypt/",
+     "title": "Monumental statue unearthed in northern Egypt (23 Apr 2026)",
+     "publisher": "Archaeology Magazine"
+    },
+    {
+     "type": "press",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/does-the-merneptah-stele-contain-the-first-mention-of-israel/",
+     "title": "Does the Merneptah Stele contain the first mention of Israel?",
+     "publisher": "Biblical Archaeology Society"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Merneptah_Stele",
+     "title": "Merneptah Stele (Egyptian Museum, Cairo)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Brooklyn_Papyrus",
+     "title": "Papyrus Brooklyn 35.1446",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos and paintings: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Full credit list per image in the video description."
+    }
+   ]
+  },
+  {
+   "match": "was ramesses ii the pharaoh of moses",
+   "film": "who-was-the-pharaoh-of-the-exodus",
+   "claim": "In October 2026 a colossal head of Ramesses II was found in the Nile Delta. Hollywood made him the pharaoh of Moses, but the Bible never names the pharaoh.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://english.ahram.org.eg/News/578928.aspx",
+     "title": "Egypt discovers remains of two colossal statues of Ramses II (13 Oct 2026)",
+     "publisher": "Ahram Online"
+    },
+    {
+     "type": "press",
+     "url": "https://archaeology.org/news/2026/10/16/fragments-of-colossal-statues-uncovered-in-northern-egypt/",
+     "title": "Fragments of colossal statues uncovered in northern Egypt (16 Oct 2026)",
+     "publisher": "Archaeology Magazine"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A11%3B+1+Kings+6%3A1&version=NIV",
+     "title": "Exodus 1:11; 1 Kings 6:1",
+     "publisher": "The Bible"
+    }
+   ]
+  },
+  {
+   "match": "oldest mention of israel outside the bible",
+   "film": "who-was-the-pharaoh-of-the-exodus",
+   "claim": "The Merneptah Stele (about 1208 BC) says 'Israel is laid waste, its seed is not.' By then Israel was already a people in Canaan.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/does-the-merneptah-stele-contain-the-first-mention-of-israel/",
+     "title": "Does the Merneptah Stele contain the first mention of Israel?",
+     "publisher": "Biblical Archaeology Society"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Merneptah_Stele",
+     "title": "Merneptah Stele (Egyptian Museum, Cairo)",
+     "publisher": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "match": "name from exodus found in an egyptian papyrus",
+   "film": "who-was-the-pharaoh-of-the-exodus",
+   "claim": "Papyrus Brooklyn 35.1446 (about 1740 BC) lists servants with Semitic names. One is called Shiphrah, like the midwife in Exodus 1.",
+   "sources": [
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Brooklyn_Papyrus",
+     "title": "Papyrus Brooklyn 35.1446",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A15-17&version=NIV",
+     "title": "Exodus 1:15–17",
+     "publisher": "The Bible"
+    }
+   ]
+  },
+  {
+   "match": "who killed james starkey",
+   "film_id": "who-killed-james-starkey",
+   "duration": "8 MIN",
+   "claim": "In January 1938 James Starkey, who uncovered biblical Lachish, was shot dead near Hebron. The British blamed a rebel band. A 2026 study links the killing to a land dispute; critics such as Raz Kletter say the evidence does not prove it.",
+   "sources": [
+    {
+     "type": "paper",
+     "url": "https://reference-global.com/article/10.5334/bha-749",
+     "title": "Marom & Garfinkel, the murder of James Leslie Starkey (2026)",
+     "publisher": "Bulletin of the History of Archaeology"
+    },
+    {
+     "type": "press",
+     "url": "https://www.ynetnews.com/environment/article/hjfgzpqagg",
+     "title": "Who killed British archaeologist James Starkey? 88-year-old murder mystery may be solved (6 Nov 2026)",
+     "publisher": "Ynetnews"
+    },
+    {
+     "type": "press",
+     "url": "https://www.eurekalert.org/news-releases/1150327",
+     "title": "News release on the Starkey study (Nov 2026)",
+     "publisher": "EurekAlert!"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/James_Leslie_Starkey",
+     "title": "James Leslie Starkey",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Lachish_letters",
+     "title": "The Lachish Letters (British Museum)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Jeremiah+34%3A7&version=NIV",
+     "title": "Jeremiah 34:7",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "images",
+     "url": "https://www.loc.gov/collections/matson-photographs/",
+     "title": "Photos: Matson Collection",
+     "publisher": "Library of Congress"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos and paintings: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Full credit list per image in the video description."
+    }
+   ]
+  },
+  {
+   "match": "archaeologist murdered on the road to jerusalem",
+   "film": "who-killed-james-starkey",
+   "claim": "Robbery by rebels, or a planned killing over land? A 2026 study reopened the 1938 murder of James Starkey; other scholars disagree.",
+   "sources": [
+    {
+     "type": "paper",
+     "url": "https://reference-global.com/article/10.5334/bha-749",
+     "title": "Marom & Garfinkel, the murder of James Leslie Starkey (2026)",
+     "publisher": "Bulletin of the History of Archaeology"
+    },
+    {
+     "type": "press",
+     "url": "https://www.ynetnews.com/environment/article/hjfgzpqagg",
+     "title": "Who killed British archaeologist James Starkey? 88-year-old murder mystery may be solved (6 Nov 2026)",
+     "publisher": "Ynetnews"
+    },
+    {
+     "type": "press",
+     "url": "https://www.eurekalert.org/news-releases/1150327",
+     "title": "News release on the Starkey study (Nov 2026)",
+     "publisher": "EurekAlert!"
+    }
+   ]
+  },
+  {
+   "match": "the lachish letters",
+   "film": "who-killed-james-starkey",
+   "claim": "Ink letters on pottery, found at Lachish in 1935, from the last days before Babylon destroyed Judah. 'We cannot see Azekah.'",
+   "sources": [
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Lachish_letters",
+     "title": "The Lachish Letters (British Museum)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Jeremiah+34%3A7&version=NIV",
+     "title": "Jeremiah 34:7",
+     "publisher": "The Bible"
+    }
+   ]
+  },
+  {
+   "match": "was this archaeologist killed over land",
+   "film": "who-killed-james-starkey",
+   "claim": "In 1937 a farmer wrote that his livelihood depended on the land under the Lachish dig. A year later Starkey was shot. A 2026 study links the two; critics say the British caught a rebel band.",
+   "sources": [
+    {
+     "type": "paper",
+     "url": "https://reference-global.com/article/10.5334/bha-749",
+     "title": "Marom & Garfinkel, the murder of James Leslie Starkey (2026)",
+     "publisher": "Bulletin of the History of Archaeology"
+    },
+    {
+     "type": "press",
+     "url": "https://www.ynetnews.com/environment/article/hjfgzpqagg",
+     "title": "Who killed British archaeologist James Starkey? 88-year-old murder mystery may be solved (6 Nov 2026)",
+     "publisher": "Ynetnews"
+    },
+    {
+     "type": "press",
+     "url": "https://www.eurekalert.org/news-releases/1150327",
+     "title": "News release on the Starkey study (Nov 2026)",
+     "publisher": "EurekAlert!"
+    }
+   ]
+  },
+  {
+   "match": "lost pages of paul's letters, read from ghost ink",
+   "film_id": "lost-pages-of-pauls-letters",
+   "duration": "8 MIN",
+   "claim": "Codex H, a 6th-century book of Paul's letters, was cut up on Mount Athos. In 2026 a Glasgow team read parts of 42 lost pages from mirror-image ink traces. No new letter of Paul, but the earliest known chapter lists for his letters.",
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.gla.ac.uk/news/archiveofnews/2026/april/headline_1263245_en.html",
+     "title": "42 lost pages of a New Testament manuscript revealed (24 Apr 2026)",
+     "publisher": "University of Glasgow"
+    },
+    {
+     "type": "press",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/pauls-lost-words-recovered/",
+     "title": "Paul's lost words recovered",
+     "publisher": "Biblical Archaeology Society"
+    },
+    {
+     "type": "primary",
+     "url": "https://codexh.arts.gla.ac.uk/",
+     "title": "Codex H digital edition",
+     "publisher": "University of Glasgow"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos and paintings: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Full credit list per image in the video description."
+    }
+   ]
+  },
+  {
+   "match": "read lost bible pages from ghost ink",
+   "film": "lost-pages-of-pauls-letters",
+   "claim": "Ultraviolet and infrared imaging recovered parts of 42 lost pages of Codex H from the ghost of their ink.",
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.gla.ac.uk/news/archiveofnews/2026/april/headline_1263245_en.html",
+     "title": "42 lost pages of a New Testament manuscript revealed (24 Apr 2026)",
+     "publisher": "University of Glasgow"
+    },
+    {
+     "type": "press",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/pauls-lost-words-recovered/",
+     "title": "Paul's lost words recovered",
+     "publisher": "Biblical Archaeology Society"
+    },
+    {
+     "type": "primary",
+     "url": "https://codexh.arts.gla.ac.uk/",
+     "title": "Codex H digital edition",
+     "publisher": "University of Glasgow"
+    }
+   ]
+  },
+  {
+   "match": "letter to titus once had six chapters",
+   "film": "lost-pages-of-pauls-letters",
+   "claim": "Modern Bibles give Titus three chapters. Codex H divided it into six. Chapter numbers were added by later readers.",
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.gla.ac.uk/news/archiveofnews/2026/april/headline_1263245_en.html",
+     "title": "42 lost pages of a New Testament manuscript revealed (24 Apr 2026)",
+     "publisher": "University of Glasgow"
+    },
+    {
+     "type": "press",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/pauls-lost-words-recovered/",
+     "title": "Paul's lost words recovered",
+     "publisher": "Biblical Archaeology Society"
+    }
+   ]
+  },
+  {
+   "match": "the bible book monks cut apart",
+   "film": "lost-pages-of-pauls-letters",
+   "claim": "Around the 13th century, monks on Mount Athos reused the pages of Codex H for bindings. Its pieces are now in five countries.",
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.gla.ac.uk/news/archiveofnews/2026/april/headline_1263245_en.html",
+     "title": "42 lost pages of a New Testament manuscript revealed (24 Apr 2026)",
+     "publisher": "University of Glasgow"
+    },
+    {
+     "type": "press",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/pauls-lost-words-recovered/",
+     "title": "Paul's lost words recovered",
+     "publisher": "Biblical Archaeology Society"
+    }
+   ]
+  },
+  {
+   "match": "tabernacle at shiloh? the 2026 discovery",
+   "film_id": "the-tabernacle-at-shiloh",
+   "duration": "7 MIN",
+   "claim": "The ABR team says a stone building at Shiloh has proportions similar to the biblical Tabernacle. Israel Finkelstein says there is no valid evidence, and the full results are not yet peer-reviewed.",
+   "sources": [
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Exodus+26-27%3B+Joshua+18%3A1%3B+1+Samuel+1-4%3B+Jeremiah+7%3A12&version=NIV",
+     "title": "Exodus 26–27; Joshua 18:1; 1 Samuel 1–4; Jeremiah 7:12",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "official",
+     "url": "https://biblearchaeology.org/abr-announces-three-significant-discoveries-at-shiloh-from-2026-season/",
+     "title": "ABR announces three significant discoveries at Shiloh from 2026 season (22 Jun 2026)",
+     "publisher": "Associates for Biblical Research"
+    },
+    {
+     "type": "press",
+     "url": "https://www.avvenire.it/agora/cultura/la-casa-dellarca-dellalleanza-scoperta-che-divide_103597",
+     "title": "La casa dell'Arca dell'Alleanza, scoperta che divide (incl. Israel Finkelstein)",
+     "publisher": "Avvenire"
+    },
+    {
+     "type": "press",
+     "url": "https://www.jns.org/news/israel-news/ancient-storage-jars-unearthed-near-shiloh-tabernacle-site",
+     "title": "Ancient storage jars unearthed near Shiloh Tabernacle site",
+     "publisher": "JNS"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos and paintings: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Full credit list per image in the video description."
+    }
+   ]
+  },
+  {
+   "match": "did they find the tabernacle at shiloh",
+   "film": "the-tabernacle-at-shiloh",
+   "claim": "A monumental stone building at Shiloh with Tabernacle-like proportions, says the excavation team. Critics say it is not proven, and the Tabernacle was a tent.",
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://biblearchaeology.org/abr-announces-three-significant-discoveries-at-shiloh-from-2026-season/",
+     "title": "ABR announces three significant discoveries at Shiloh from 2026 season (22 Jun 2026)",
+     "publisher": "Associates for Biblical Research"
+    },
+    {
+     "type": "press",
+     "url": "https://www.avvenire.it/agora/cultura/la-casa-dellarca-dellalleanza-scoperta-che-divide_103597",
+     "title": "La casa dell'Arca dell'Alleanza, scoperta che divide (incl. Israel Finkelstein)",
+     "publisher": "Avvenire"
+    },
+    {
+     "type": "press",
+     "url": "https://www.jns.org/news/israel-news/ancient-storage-jars-unearthed-near-shiloh-tabernacle-site",
+     "title": "Ancient storage jars unearthed near Shiloh Tabernacle site",
+     "publisher": "JNS"
+    }
+   ]
+  },
+  {
+   "match": "gate where eli died",
+   "film": "the-tabernacle-at-shiloh",
+   "claim": "1 Samuel 4 says the priest Eli fell by the gate of Shiloh and died. The team found a gate complex there; it admits the link is not proven.",
+   "sources": [
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=1+Samuel+4%3A12-18&version=NIV",
+     "title": "1 Samuel 4:12–18",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "press",
+     "url": "https://jpost.com/archaeology/article-860618",
+     "title": "Excavations at Shiloh (2025)",
+     "publisher": "The Jerusalem Post"
+    },
+    {
+     "type": "official",
+     "url": "https://biblearchaeology.org/abr-announces-three-significant-discoveries-at-shiloh-from-2026-season/",
+     "title": "ABR announces three significant discoveries at Shiloh from 2026 season (22 Jun 2026)",
+     "publisher": "Associates for Biblical Research"
+    }
+   ]
+  },
+  {
+   "match": "right side bones of shiloh",
+   "film": "the-tabernacle-at-shiloh",
+   "claim": "Many animal bones at Shiloh come from the right side. In Leviticus 7:32 the right thigh went to the priest. Critics say none of it proves the Tabernacle stood there.",
+   "sources": [
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Leviticus+7%3A32&version=NIV",
+     "title": "Leviticus 7:32",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "official",
+     "url": "https://biblearchaeology.org/abr-announces-three-significant-discoveries-at-shiloh-from-2026-season/",
+     "title": "ABR announces three significant discoveries at Shiloh from 2026 season (22 Jun 2026)",
+     "publisher": "Associates for Biblical Research"
+    },
+    {
+     "type": "paper",
+     "url": "https://biblearchaeology.org/wp-content/uploads/2026/07/The-Shiloh-Favissa-Israels-Only-Levitically-Sanctioned-Cultic-Deposit.pdf",
+     "title": "The Shiloh favissa: Israel's only Levitically sanctioned cultic deposit",
+     "publisher": "Associates for Biblical Research"
+    }
+   ]
+  },
+  {
+   "match": "hanukkah villain's coin",
+   "claim": "Days before Hanukkah 2026, the Israel Antiquities Authority revealed a bronze coin of Antiochus IV (175–172 BC) with an elephant head, found near Ness Ziona. The expert says the coin itself is not rare; the timing makes the story.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://www.timesofisrael.com/coin-of-evil-king-antiochus-featuring-war-elephant-unearthed-in-central-israel/",
+     "title": "Coin of 'evil' King Antiochus, featuring war elephant, unearthed in central Israel (30 Nov 2026)",
+     "publisher": "The Times of Israel"
+    },
+    {
+     "type": "press",
+     "url": "https://www.jpost.com/archaeology/article-916586",
+     "title": "Antiochus IV coin found in Ness Ziona excavation (30 Nov 2026)",
+     "publisher": "The Jerusalem Post"
+    },
+    {
+     "type": "press",
+     "url": "https://www.heritagedaily.com/2026/11/rare-antiochus-iv-coin-unearthed-in-2300-year-old-farmhouse/160206",
+     "title": "Antiochus IV coin unearthed in 2,300-year-old farmhouse",
+     "publisher": "HeritageDaily"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=1+Maccabees+6%3A28-46%3B+2+Maccabees+6%3A1-2&version=NRSVUE",
+     "title": "1 Maccabees 6:28–46 and 2 Maccabees 6:1–2",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/wiki/Category:Antiochus_IV_Epiphanes",
+     "title": "Coin shown: same type, Bibliothèque nationale de France",
+     "publisher": "Wikimedia Commons",
+     "note": "The coin in the video is the same type, not the Ness Ziona coin itself."
+    }
+   ]
+  },
   {
    "match": "Noah's Ark Wood Dated",
    "claim": "On 22 November 2026 Noah's Ark Scans said charred wood from the Durupınar formation in eastern Turkey dates to the time of Noah's Flood. Their graphic shows two radiocarbon ranges (2456–2203 BC and 2446–2143 BC) with lines at 2348 and 2304 BC. 2348 BC is exactly the Flood year Archbishop James Ussher calculated in 1650. The lab has not been named and no report has been published; a carbon date only shows when a tree died, not that the wood was part of a ship.",
