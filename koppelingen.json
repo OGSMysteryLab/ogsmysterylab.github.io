@@ -31,6 +31,137 @@
  },
  "items": [
   {
+   "match": "lost church bigger than the white house",
+   "claim": "In November 2026 a Sudanese-Polish team reached the original floor of the Great Church of Jesus in Old Dongola, capital of the Christian kingdom of Makuria. It is estimated at about 57 × 47 m (187 × 154 ft), with walls still 11 m high, probably the largest church of medieval Nubia. Team leader Artur Obłuski compares it to the White House. So far the floor was reached at one staircase; most of the church is still buried.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://www.opb.org/article/2026/11/17/a-hidden-cathedral-floor-emerges-in-sudan-revealing-one-of-the-biggest-medieval-churches/",
+     "title": "A hidden cathedral floor emerges in Sudan (AP, 17 Nov 2026)",
+     "publisher": "OPB / Associated Press"
+    },
+    {
+     "type": "press",
+     "url": "https://archaeologymag.com/2026/11/original-floor-of-nubias-largest-cathedral-in-sudan/",
+     "title": "Archaeologists reach the original floor of Nubia's largest cathedral",
+     "publisher": "Archaeology Magazine"
+    },
+    {
+     "type": "press",
+     "url": "https://www.thedailybeast.com/archeologists-make-jaw-dropping-discovery-bigger-than-white-house",
+     "title": "Archaeologists make discovery bigger than the White House",
+     "publisher": "The Daily Beast"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=1+Samuel+2%3A1-10&version=NIV",
+     "title": "1 Samuel 2:1–10 (Prayer of Hannah)",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos, paintings and video: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Old Dongola photos are of the site, not of the newly excavated floor; the North Church is labelled as such."
+    }
+   ]
+  },
+  {
+   "match": "new testament scraps found in oxford",
+   "claim": "A UCL / Oxford / Birmingham project (\"Christian Books from Oxyrhynchus\", led by Nikolaos Gonis) will study and publish about 170 unpublished papyri from the Oxyrhynchus collection in Oxford: about 40 New Testament, about 120 Greek Old Testament and 10 early Christian texts. They were dug up in Egypt in 1896–1907. They are not new Bible passages and are not dated yet.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://orthodoxhouse.com/article/news-f22b03e9",
+     "title": "Oxford: Ancient Greek papyri shed new light on Bible history (4 Dec 2026)",
+     "publisher": "Orthodox House"
+    },
+    {
+     "type": "press",
+     "url": "https://wisevoter.com/world/2026/12/04/oxford-oxyrhynchus-170-unpublished-manuscripts",
+     "title": "Oxford papyri reveal 170 unpublished manuscripts (4 Dec 2026)",
+     "publisher": "Wisevoter"
+    },
+    {
+     "type": "expert",
+     "url": "https://x.com/ProfTCSchmidt/status/2127479403815092288",
+     "title": "T.C. Schmidt (Fairfield University) on the find, 30 Nov 2026",
+     "publisher": "X",
+     "note": "Outside scholar, not part of the project."
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
+     "title": "Oxyrhynchus Papyri",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos, paintings and video: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Papyri shown are earlier, already published Oxyrhynchus finds, labelled \"EARLIER FIND\"."
+    }
+   ]
+  },
+  {
+   "match": "baal rules",
+   "claim": "Six letters in reddish ink on a 12th-century BC storage jar from Tel Lachish (2025 season), read as Baʿal-shalit, \"Baal rules\", probably a personal name. Only the lower halves of the letters survive; the authors call the reading a proposal.",
+   "sources": [
+    {
+     "type": "paper",
+     "url": "https://jjar.huji.ac.il/sites/default/files/jjar/files/jjar09_02_lachish.pdf",
+     "title": "Vainstub, Weissbein, Kang, Halevi & Garfinkel (2026), A Late Bronze Age Canaanite jar inscription from Lachish",
+     "publisher": "Jerusalem Journal of Archaeology 9: 14–30"
+    },
+    {
+     "type": "press",
+     "url": "https://biblical-archaeology.org/en/publications/a-canaanite-name-in-red-ink-a-3200-year-old-jar-inscription-from-lachish-new-research/",
+     "title": "A Canaanite name in red ink (29 Nov 2026)",
+     "publisher": "Biblical Archaeology"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=1+Kings+18%3B+Genesis+42%3A6&version=NIV",
+     "title": "1 Kings 18; Genesis 42:6",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos, paintings and video: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "The jar with the red letters from Lachish shown is another, 13th-century BC jar, labelled as such."
+    }
+   ]
+  },
+  {
+   "match": "hanukkah-era seal",
+   "claim": "Days before Hanukkah 2026 the Temple Mount Sifting Project announced a clay sealing with Tyche, found by a visitor in Temple Mount soil. It resembles a coin and seal from 168/167 BC under Antiochus IV. Possibly the first Tyche seal from Jerusalem, but the soil was removed without proper excavation.",
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://tmsifting.org/en/2026/12/04/a-pre-hanukkah-mini-miracle-rare-hellenistic-sealing-linked-to-hanukkah-era/",
+     "title": "A pre-Hanukkah mini miracle (4 Dec 2026)",
+     "publisher": "Temple Mount Sifting Project"
+    },
+    {
+     "type": "press",
+     "url": "https://www.jpost.com/archaeology/article-917102",
+     "title": "First Tyche seal found in Jerusalem (4 Dec 2026)",
+     "publisher": "The Jerusalem Post"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos, paintings and video: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "The seal itself is not shown (© TMSP); museum Tyche statues and coin are shown instead."
+    }
+   ]
+  },
+  {
    "match": "night 185,000 soldiers died",
    "film_id": "the-night-185000-soldiers-died",
    "duration": "9 MIN",
