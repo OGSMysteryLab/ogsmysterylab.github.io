@@ -31,6 +31,378 @@
  },
  "items": [
   {
+   "match": "dinosaur tracks go straight up a wall",
+   "claim": "Cal Orck'o, a limestone quarry of the FANCESA cement company just outside Sucre, Bolivia, holds a near-vertical wall (about 70 degrees, roughly 100 m high) with 12,092 dinosaur tracks in 465 trackways, made about 68 million years ago in the Late Cretaceous. The tracks were found in 1994. They were left on a flat, muddy lakeshore; the rise of the Andes later tilted the layer upright. One trail of a young predator, nicknamed 'Johnny Walker', is about 347 m long.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://atlasobscura.com/places/dinosaur-dance-floor",
+     "title": "Cal Orck'o, the Dinosaur Dance Floor",
+     "publisher": "Atlas Obscura"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Cal_Orcko",
+     "title": "Cal Orcko (12,092 tracks in 465 trackways)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "press",
+     "url": "https://theculturetrip.com/bolivia/articles/cal-orcko-what-to-know-about-sucres-dinosaur-dance-floor",
+     "title": "Cal Orcko: what to know about Sucre's dinosaur dance floor",
+     "publisher": "Culture Trip"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Two short clips are AI: a slow camera move on a real photo of the wall, and a reconstruction of dinosaurs on the lakeshore (labelled). Drone video of the Andes: Pexels."
+    }
+   ]
+  },
+  {
+   "match": "tartaria was on every old map",
+   "claim": "'Tartary' (Tartaria) was a blanket name on European maps, used from the 13th to the 19th century, for the huge part of Asia between the Caspian Sea, the Urals and the Pacific that European mapmakers knew little about. As knowledge grew, it was replaced by names such as Siberia, Mongolia, Manchuria and Turkestan, or by the Russian and Chinese empires. The modern 'Tartarian Empire' (a lost advanced civilisation that was erased) is an internet conspiracy theory without historical support.",
+   "sources": [
+    {
+     "type": "article",
+     "url": "https://blogs.loc.gov/maps/2025/06/tracking-tartary-on-western-maps/",
+     "title": "Tracking Tartary on Western Maps (June 2025)",
+     "publisher": "Library of Congress, Worlds Revealed"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Tartary",
+     "title": "Tartary",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Tartarian_Empire",
+     "title": "Tartarian Empire (conspiracy theory)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Maps: Ortelius 1570, John Speed 1626, Cantelli 1683, Hase 1739, Encyclopaedia Britannica 1771, SDUK 1838, Tallis 1851",
+     "publisher": "Public domain, via Wikimedia Commons",
+     "note": "The candle-lit map shot and the cartographer are AI (labelled \"Illustration\"). Landscape video: Pexels."
+    }
+   ]
+  },
+  {
+   "match": "griffin myth really a dinosaur",
+   "claim": "Historian Adrienne Mayor proposed (Archaeology magazine 1994; The First Fossil Hunters, 2000) that the griffin legend came from Protoceratops fossils that ancient gold prospectors saw in Central Asia. Protoceratops was a beaked dinosaur of about 2 m with a bony frill, from the Gobi. In 2024 Mark Witton and Richard Hing (University of Portsmouth, Interdisciplinary Science Reviews) tested the idea: the fossils lie hundreds of kilometres from the ancient gold sites, and 'none of the arguments withstood scrutiny'.",
+   "sources": [
+    {
+     "type": "press release",
+     "url": "https://www.port.ac.uk/news-events-and-blogs/news/new-study-finds-dinosaur-fossils-did-not-inspire-the-mythological-griffin",
+     "title": "New study finds dinosaur fossils did not inspire the mythological griffin (June 2024)",
+     "publisher": "University of Portsmouth"
+    },
+    {
+     "type": "paper",
+     "url": "https://journals.sagepub.com/doi/10.1177/03080188241255543",
+     "title": "Witton & Hing (2024), Interdisciplinary Science Reviews",
+     "publisher": "SAGE"
+    },
+    {
+     "type": "article",
+     "url": "https://www.gi.alaska.edu/alaska-science-forum/search-gold-guarding-griffins",
+     "title": "In search of gold-guarding griffins",
+     "publisher": "Alaska Science Forum"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "The griffin and the nomads finding a skull are AI illustrations. Fossil and desert video: Pexels."
+    }
+   ]
+  },
+  {
+   "match": "speed of light hidden in the great pyramid",
+   "claim": "A viral claim says the Great Pyramid sits at latitude 29.9792458° N, the same digits as the speed of light, 299,792,458 m/s. The pyramid is so large that about 20,000 lines of latitude cross it at that precision, so a match can always be picked. The metre was only introduced in the 1790s and the exact value of the speed of light was fixed in 1983; the builders (around 2560 BC) measured in royal cubits. A coincidence.",
+   "sources": [
+    {
+     "type": "fact-check",
+     "url": "https://fullfact.org/online/great-pyramid-speed-of-light/",
+     "title": "The Great Pyramid's location isn't as spooky as this post makes out",
+     "publisher": "Full Fact"
+    },
+    {
+     "type": "fact-check",
+     "url": "https://www.snopes.com/fact-check/pyramid-location-speed-light",
+     "title": "Is the Great Pyramid's latitude the speed of light?",
+     "publisher": "Snopes"
+    },
+    {
+     "type": "media",
+     "url": "https://commons.wikimedia.org/wiki/File:Artificial_stars_over_Paranal.webm",
+     "title": "Artificial stars over Paranal (laser guide star video)",
+     "publisher": "ESO, CC BY 4.0"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Lumière film 'Les Pyramides' (1897, public domain); aerial photo by Eduard Spelterini (1904); Giza video: Pexels."
+    }
+   ]
+  },
+  {
+   "match": "ufo shut down this airport in india",
+   "claim": "On 19 November 2023, from about 2:30 PM, staff at Imphal airport (Manipur, India) reported a white object in the sky. It hung above the control tower; operations stopped for nearly three hours, two flights were diverted and three departures delayed. The Indian Air Force sent a Rafale fighter, then a second one; both found nothing. In December 2023 the government told the Lok Sabha that the object was visible until 4:05 PM and then disappeared, without giving an explanation.",
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://eparlib.nic.in/bitstream/123456789/2970343/1/AU2024.pdf",
+     "title": "Lok Sabha unstarred question on the UFO near Imphal airport (answer, Dec 2023)",
+     "publisher": "Parliament of India"
+    },
+    {
+     "type": "press",
+     "url": "https://www.deccanherald.com/india/ufo-near-imphal-airport-was-visible-till-sometime-before-sunset-on-nov-19-then-disappeared-centre-2811341",
+     "title": "UFO near Imphal airport was visible till before sunset, then disappeared",
+     "publisher": "Deccan Herald"
+    },
+    {
+     "type": "press",
+     "url": "https://www.indiatvnews.com/news/india/indian-air-force-scrambled-rafale-jets-to-search-for-ufo-sighted-near-imphal-manipur-commercial-flights-affected-latest-updates-2023-11-20-903544",
+     "title": "IAF scrambled Rafale jets to search for UFO sighted near Imphal",
+     "publisher": "India TV"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "The object above the tower is an AI reconstruction on a real photo of Imphal airport (labelled). Airport and jet video: Pexels."
+    }
+   ]
+  },
+  {
+   "match": "government just posted bigfoot files",
+   "claim": "On 15 October 2026 the US Forest Service put a folder 'Bigfoot/Sasquatch Records' in its FOIA Reading Room with three documents: an encounter report from Montana (1941), an investigation of tracks in Umatilla National Forest (18 June 1982) and a Clark Fork Valley Press newspaper article (2003). The agency gave no clear reason. Anthropologist David Daegling called it 'standard Bigfoot fare'. No evidence that Bigfoot exists.",
+   "sources": [
+    {
+     "type": "official",
+     "url": "https://www.fs.usda.gov/about-agency/foia/reading-room",
+     "title": "FOIA Reading Room: Bigfoot/Sasquatch Records (15 Oct 2026)",
+     "publisher": "US Forest Service"
+    },
+    {
+     "type": "press",
+     "url": "https://www.smithsonianmag.com/smart-news/the-us-forest-service-just-published-three-bigfoot-documents-detailing-supposed-sightings-over-62-years-whats-behind-the-release-180989949/",
+     "title": "The U.S. Forest Service just published three Bigfoot documents (30 Nov 2026)",
+     "publisher": "Smithsonian Magazine"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "The figure in the forest and the footprints in the snow are AI. The plaster casts are a museum display, not the tracks from the article."
+    }
+   ]
+  },
+  {
+   "match": "lost 9 word telegram",
+   "claim": "A nine-word telegram, 'Hostilities with Japan commenced with air raid on Pearl', stamped URGENT, reached the War Department in Washington at 3:38 PM (10:08 AM Hawaii time) on 7 December 1941, while the attack was still going on. Decades later it was offered at a Maryland auction (estimate $25,000–$50,000). The National Archives' recovery team stepped in and the owners handed it over; it is on display at the National Archives Museum until 5 January 2027.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984/",
+     "title": "A nine-word telegram reporting the Pearl Harbor attack has been discovered (4 Dec 2026)",
+     "publisher": "Smithsonian Magazine"
+    },
+    {
+     "type": "official",
+     "url": "https://naraoig.oversight.gov/sites/default/files/reports/2026-12/OIG%20Report%2026-R-10.pdf",
+     "title": "Report 26-R-10: Significant Recovery of NARA Holding",
+     "publisher": "National Archives Office of Inspector General"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "The telegram shown is the real document (NARA). Only the moving smoke on the real USS Shaw photo is AI."
+    }
+   ]
+  },
+  {
+   "match": "ufos over washington in 1952",
+   "claim": "On 19–20 July 1952 radar at Washington National Airport showed unknown objects; F-94 jets came, the objects vanished and returned after the jets left; it happened again on 26–27 July. On 29 July the Air Force blamed a temperature inversion. A CIA briefing of 14 August 1952, released in the Pentagon's eighth batch of UAP files (20 Nov 2026), mentions about 1,500 saucer reports, about 20% unexplained. No evidence of aliens.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://www.livenowfox.com/news/pentagon-releases-eighth-batch-declassified-ufo-files",
+     "title": "Pentagon releases eighth batch of declassified UFO files (20 Nov 2026)",
+     "publisher": "LiveNOW from FOX"
+    },
+    {
+     "type": "press",
+     "url": "https://earthsky.org/human-world/pentagon-uap-files-part-8-radar-track-analysis/",
+     "title": "Pentagon UAP files part 8",
+     "publisher": "EarthSky"
+    },
+    {
+     "type": "press",
+     "url": "https://defensescoop.com/2026/12/08/dod-buys-casepoint-software-products-uap-disclosure/",
+     "title": "DOD buys Casepoint software to enhance UAP disclosure (8 Dec 2026)",
+     "publisher": "DefenseScoop"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/1952_Washington,_D.C._UFO_incident",
+     "title": "1952 Washington, D.C. UFO incident",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "The radar screen is an archive photo for illustration; tower, jet and Pentagon photos are illustrative."
+    }
+   ]
+  },
+  {
+   "match": "13 800 year old camp in alaska",
+   "claim": "Graf et al. (Science Advances, 2026) describe Shég' Xdaltth'í' ('They Were There'), a base camp about 13,800 years old above the Tanana River, about 55 km southeast of Fairbanks, Alaska: a hearth, earth oven, a post mark, about 51,000 artifacts, bone eyed needles and bones of mammoth, bison, horse, caribou and wolf-like animals. The paper calls it 'the earliest potential case of a habitation structure in North America'; there are no walls, and dogs are speculation.",
+   "sources": [
+    {
+     "type": "paper",
+     "url": "https://doi.org/10.1126/sciadv.aeh0802",
+     "title": "Graf et al. (2026), Shég' Xdaltth'í' and the Late Pleistocene peopling of Alaska",
+     "publisher": "Science Advances"
+    },
+    {
+     "type": "press",
+     "url": "https://www.livescience.com/archaeology/americas/archaeologists-discover-the-oldest-dwelling-in-the-western-hemisphere-at-a-13-800-year-old-site-in-alaska",
+     "title": "Oldest dwelling in the Western Hemisphere found at 13,800-year-old site in Alaska",
+     "publisher": "Live Science"
+    },
+    {
+     "type": "press",
+     "url": "https://alaskapublic.org/news/2026-11-11/interior-alaska-home-to-oldest-known-dwelling-in-western-hemisphere-research-shows",
+     "title": "Interior Alaska home to oldest known dwelling in Western Hemisphere (11 Nov 2026)",
+     "publisher": "Alaska Public Media"
+    },
+    {
+     "type": "press",
+     "url": "https://archaeology.org/collection/top-10-discoveries-of-2026/",
+     "title": "Top 10 Discoveries of 2026",
+     "publisher": "Archaeology Magazine"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "No photos of the excavation itself; hearth, oven and point animations are our own."
+    }
+   ]
+  },
+  {
+   "match": "one hill in jerusalem",
+   "claim": "A timeline of the Temple Mount: David buys Araunah's threshing floor (2 Samuel 24), Solomon builds the First Temple (1 Kings 6), Babylon destroys it in 586 BC (2 Kings 25), it is rebuilt under Zerubbabel (Ezra 3–6, about 516 BC), Herod expands it from about 20 BC, Rome destroys it in 70 AD, and the Dome of the Rock is completed in 691/692 AD. Dates for David and Solomon are approximate.",
+   "sources": [
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3B1+Kings+6%3B2+Kings+25%3BEzra+3-6&version=NRSVUE",
+     "title": "2 Samuel 24; 1 Kings 6; 2 Kings 25; Ezra 3–6",
+     "publisher": "The Bible (NRSVUE)"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.gutenberg.org/ebooks/2850",
+     "title": "Josephus, The Jewish War, book 6 (destruction of 70 AD)",
+     "publisher": "Project Gutenberg"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Temple_Mount",
+     "title": "Temple Mount",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Paintings (Tissot, Hayez, Repin), the Israel Museum model and photos; the threshing floor is a modern example."
+    }
+   ]
+  },
+  {
+   "match": "real burial chamber was hidden for 190 years",
+   "claim": "Mohamed Ismail Khaled (University of Würzburg) reports in The Journal of Egyptian Archaeology (Dec 2026) that the room John Shae Perring entered in 1837 in Sahure's pyramid at Abusir was the antechamber. The real burial chamber lies just west of it: 8.85 × 3.65 m, the largest securely documented burial chamber of the 5th and 6th Dynasties, with basalt sarcophagus fragments. No mummy was found.",
+   "sources": [
+    {
+     "type": "paper",
+     "url": "https://doi.org/10.1177/03075133261496303",
+     "title": "Khaled (2026), The Discovery of the Burial Chamber of Sahura's Pyramid at Abusir",
+     "publisher": "The Journal of Egyptian Archaeology"
+    },
+    {
+     "type": "press",
+     "url": "https://archaeologymag.com/2026/12/egyptian-king-sahura-hidden-burial-chamber/",
+     "title": "Egyptian king's hidden burial chamber found after 190 years (4 Dec 2026)",
+     "publisher": "Archaeology Magazine"
+    },
+    {
+     "type": "press",
+     "url": "https://www.heritagedaily.com/2026/12/archaeologists-identify-royal-burial-chamber-inside-pharaoh-sahuras-pyramid/160268",
+     "title": "Archaeologists identify royal burial chamber inside Sahura's pyramid (4 Dec 2026)",
+     "publisher": "HeritageDaily"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "Photos of the new chamber are © Abusir Project and not shown; chambers of other pyramids are labelled."
+    }
+   ]
+  },
+  {
+   "match": "was jesus born on december 25",
+   "claim": "Tom C. Schmidt (Fairfield University) published in Vigiliae Christianae a Latin passage, attributed to Bishop Victorinus of Pettau (3rd century), that gives 25 December ('VIII Kal. Ian.') as Jesus' birth date; it survives in a 9th-century manuscript. It may predate Aurelian's Sol Invictus festival (274 AD). Schmidt says it shows why Christians chose the date, not that the date is correct; the same text makes Jesus 49 years old.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://wisevoter.com/world/2026/12/07/ninth-century-passage-december-25-jesus-birth",
+     "title": "T.C. Schmidt, Vigiliae Christianae: the Victorinus passage (7 Dec 2026)",
+     "publisher": "Wisevoter"
+    },
+    {
+     "type": "press",
+     "url": "https://www.yahoo.com/news/science/articles/ancient-jesus-paper-upending-birth-131610752.html",
+     "title": "Ancient Jesus paper upending birth theory discovered at Yale",
+     "publisher": "Newsweek via Yahoo"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Chronograph_of_354",
+     "title": "Chronograph of 354 (oldest Roman calendar listing Christmas)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org/",
+     "title": "Photos: Wikimedia Commons",
+     "publisher": "Public domain / CC0 / CC BY / CC BY-SA",
+     "note": "The manuscript itself is not on Commons; a similar 9th-century Latin book is shown and labelled."
+    }
+   ]
+  },
+  {
    "match": "lost church bigger than the white house",
    "claim": "In November 2026 a Sudanese-Polish team reached the original floor of the Great Church of Jesus in Old Dongola, capital of the Christian kingdom of Makuria. It is estimated at about 57 × 47 m (187 × 154 ft), with walls still 11 m high, probably the largest church of medieval Nubia. Team leader Artur Obłuski compares it to the White House. So far the floor was reached at one staircase; most of the church is still buried.",
    "sources": [
@@ -51,12 +423,6 @@
      "url": "https://www.thedailybeast.com/archeologists-make-jaw-dropping-discovery-bigger-than-white-house",
      "title": "Archaeologists make discovery bigger than the White House",
      "publisher": "The Daily Beast"
-    },
-    {
-     "type": "primary",
-     "url": "https://www.biblegateway.com/passage/?search=1+Samuel+2%3A1-10&version=NIV",
-     "title": "1 Samuel 2:1–10 (Prayer of Hannah)",
-     "publisher": "The Bible"
     },
     {
      "type": "images",
