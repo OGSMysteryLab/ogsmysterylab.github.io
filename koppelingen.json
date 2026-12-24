@@ -30,7 +30,13 @@
   "the-tabernacle-at-shiloh": "Did They Find the Tabernacle at Shiloh? The 2026 Discovery",
   "turks-and-native-americans": "Turks and Native Americans: Long Lost Cousins? The Full Story",
   "no-room-at-the-inn": "No Room at the Inn? What Luke Really Wrote About Jesus' Birth",
-  "the-tomb-of-caiaphas": "Did Archaeologists Find the Tomb of Caiaphas, the High Priest Who Tried Jesus?"
+  "the-tomb-of-caiaphas": "Did Archaeologists Find the Tomb of Caiaphas, the High Priest Who Tried Jesus?",
+  "erra-epic": "120 Lost Lines Found: The Babylonian Poem Where God Destroys His Own Land",
+  "moon-god-of-abraham": "The Moon God of Abraham's Homeland: A Stone With Its Face Cut Off",
+  "pauls-last-road": "Paul's Last Road to Rome: A Church at Three Taverns, and the Mystery of His Death",
+  "lost-town-of-peter": "The Lost Town of Peter: Boats Carved in the Church of the Apostles?",
+  "ai-lost-cities": "AI Searched 4,000-Year-Old Letters for 10 Lost Cities",
+  "bridge-under-water": "A Bridge Under Water: Were Humans on Mallorca 1,000 Years Earlier?"
  },
  "items": [
   {
@@ -8580,6 +8586,516 @@
      "type": "reference",
      "url": "https://en.wikipedia.org/wiki/Miriam_ossuary",
      "title": "Miriam ossuary (Zissu & Goren, Israel Exploration Journal 61, 2011)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "the babylonian poem where god destroys",
+   "film_id": "erra-epic",
+   "duration": "4 MIN",
+   "claim": "About 120 previously unknown lines of the Babylonian Erra Epic were identified on tablets in the Iraq Museum by Enrique Jiménez (LMU Munich) and Anmar Fadhil (University of Baghdad), with AI helping to match fragments (December 2026). About 90 percent of the poem is now thought complete. The new text includes a speech in which Marduk orders the destruction of his own country. Lines of the poem were written on amulets against plague.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/",
+     "title": "Archaeology Magazine: 120 lines of text added to ancient Mesopotamian literary work (17 Dec 2026)",
+     "publisher": "Archaeology Magazine"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Erra_(god)",
+     "title": "Overview: Erra (god) and the Erra Epic",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "press",
+     "url": "https://commons.wikimedia.org/wiki/File:Amulet_to_ward_off_plague.jpg",
+     "title": "Amulet against plague with a quotation from the Erra Epic (British Museum), Wikimedia Commons",
+     "publisher": "Wikimedia Commons"
+    },
+    {
+     "type": "press",
+     "url": "https://www.israelhayom.com/2026/12/17/erra-epic-120-lost-lines-discovered/",
+     "title": "Israel Hayom: Erra epic, 120 lost lines discovered",
+     "publisher": "Israel Hayom"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "a god who destroys his own land",
+   "film": "erra-epic",
+   "claim": "About 120 previously unknown lines of the Babylonian Erra Epic were identified on tablets in the Iraq Museum by Enrique Jiménez (LMU Munich) and Anmar Fadhil (University of Baghdad), with AI helping to match fragments (December 2026). About 90 percent of the poem is now thought complete. The new text includes a speech in which Marduk orders the destruction of his own country. Lines of the poem were written on amulets against plague.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/",
+     "title": "Archaeology Magazine: 120 lines of text added to ancient Mesopotamian literary work (17 Dec 2026)",
+     "publisher": "Archaeology Magazine"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Erra_(god)",
+     "title": "Overview: Erra (god) and the Erra Epic",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "press",
+     "url": "https://commons.wikimedia.org/wiki/File:Amulet_to_ward_off_plague.jpg",
+     "title": "Amulet against plague with a quotation from the Erra Epic (British Museum), Wikimedia Commons",
+     "publisher": "Wikimedia Commons"
+    },
+    {
+     "type": "press",
+     "url": "https://www.israelhayom.com/2026/12/17/erra-epic-120-lost-lines-discovered/",
+     "title": "Israel Hayom: Erra epic, 120 lost lines discovered",
+     "publisher": "Israel Hayom"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "the moon god of abraham s homeland",
+   "film_id": "moon-god-of-abraham",
+   "duration": "3 MIN",
+   "claim": "A limestone stele of the moon god Sin, found face down over a grave at Gre Fılla near Diyarbakır, dates to the second half of the 2nd century AD; its face was deliberately chiselled off (A. E. Bulut, Adalya, 2026). Sin's great centers were Ur and Harran, the two cities Genesis 11:31 links to Terah's family. Joshua 24:2 says Abraham's ancestors worshiped other gods; which gods is not stated.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://arkeonews.net/first-known-votive-stele-of-mesopotamias-moon-god-found-in-an-ancient-grave-in-turkiye/",
+     "title": "Arkeonews: First known votive stele of Mesopotamia's moon god found in an ancient grave in Türkiye",
+     "publisher": "Arkeonews"
+    },
+    {
+     "type": "paper",
+     "url": "https://ogsmysterylab.github.io",
+     "title": "Study: A. E. Bulut, Adalya (2026)",
+     "publisher": "Study"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Genesis+11%3A31-32%3B+Joshua+24%3A2&version=NIV",
+     "title": "Genesis 11:31-32 and Joshua 24:2",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Sin_(mythology)",
+     "title": "Overview: Sin (mythology)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Harran",
+     "title": "Overview: Harran (Ehulhul, Sabians)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Adad-guppi",
+     "title": "Overview: Nabonidus and Adad-guppi",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "the moon god with no face",
+   "film": "moon-god-of-abraham",
+   "claim": "A limestone stele of the moon god Sin, found face down over a grave at Gre Fılla near Diyarbakır, dates to the second half of the 2nd century AD; its face was deliberately chiselled off (A. E. Bulut, Adalya, 2026). Sin's great centers were Ur and Harran, the two cities Genesis 11:31 links to Terah's family. Joshua 24:2 says Abraham's ancestors worshiped other gods; which gods is not stated.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://arkeonews.net/first-known-votive-stele-of-mesopotamias-moon-god-found-in-an-ancient-grave-in-turkiye/",
+     "title": "Arkeonews: First known votive stele of Mesopotamia's moon god found in an ancient grave in Türkiye",
+     "publisher": "Arkeonews"
+    },
+    {
+     "type": "paper",
+     "url": "https://ogsmysterylab.github.io",
+     "title": "Study: A. E. Bulut, Adalya (2026)",
+     "publisher": "Study"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Genesis+11%3A31-32%3B+Joshua+24%3A2&version=NIV",
+     "title": "Genesis 11:31-32 and Joshua 24:2",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Sin_(mythology)",
+     "title": "Overview: Sin (mythology)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Harran",
+     "title": "Overview: Harran (Ehulhul, Sabians)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Adad-guppi",
+     "title": "Overview: Nabonidus and Adad-guppi",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "paul s last road to rome",
+   "film_id": "pauls-last-road",
+   "duration": "4 MIN",
+   "claim": "A church with an apse, dated to the late 5th or early 6th century, has been excavated at Tres Tabernae (Three Taverns) on the Appian Way near Cisterna di Latina, where Roman Christians met Paul (Acts 28:15). A bishop is recorded there by 313. There is no evidence it was built for Paul. Acts ends without describing his death; later tradition says he was beheaded in Rome under Nero.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://arkeonews.net/1500-year-old-church-discovered-at-ancient-roman-site-linked-to-saint-paul-in-the-new-testament/",
+     "title": "Arkeonews: 1,500-year-old church discovered at ancient Roman site linked to Saint Paul (13 Dec 2026)",
+     "publisher": "Arkeonews"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Acts+27-28&version=NIV",
+     "title": "Acts 27-28 (the voyage, Malta, Three Taverns, two years in Rome)",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Romans+15%3A24-28&version=NIV",
+     "title": "Romans 15:24, 28 (Paul's plan to go to Spain)",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Tres_Tabernae",
+     "title": "Overview: Tres Tabernae",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Paul_Outside_the_Walls",
+     "title": "Overview: Basilica of Saint Paul Outside the Walls (2006 sarcophagus, 2009 dating)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Abbey_of_Tre_Fontane",
+     "title": "Overview: Abbey of Tre Fontane",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "a church found on paul s road to rome",
+   "film": "pauls-last-road",
+   "claim": "A church with an apse, dated to the late 5th or early 6th century, has been excavated at Tres Tabernae (Three Taverns) on the Appian Way near Cisterna di Latina, where Roman Christians met Paul (Acts 28:15). A bishop is recorded there by 313. There is no evidence it was built for Paul. Acts ends without describing his death; later tradition says he was beheaded in Rome under Nero.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://arkeonews.net/1500-year-old-church-discovered-at-ancient-roman-site-linked-to-saint-paul-in-the-new-testament/",
+     "title": "Arkeonews: 1,500-year-old church discovered at ancient Roman site linked to Saint Paul (13 Dec 2026)",
+     "publisher": "Arkeonews"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Acts+27-28&version=NIV",
+     "title": "Acts 27-28 (the voyage, Malta, Three Taverns, two years in Rome)",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=Romans+15%3A24-28&version=NIV",
+     "title": "Romans 15:24, 28 (Paul's plan to go to Spain)",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Tres_Tabernae",
+     "title": "Overview: Tres Tabernae",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Paul_Outside_the_Walls",
+     "title": "Overview: Basilica of Saint Paul Outside the Walls (2006 sarcophagus, 2009 dating)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Abbey_of_Tre_Fontane",
+     "title": "Overview: Abbey of Tre Fontane",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "the lost town of peter",
+   "film_id": "lost-town-of-peter",
+   "duration": "3 MIN",
+   "claim": "Two boats, one with a cast net, were reported carved into the wall of the Byzantine church at el-Araj on the Sea of Galilee (December 2026). The excavators identify el-Araj with Bethsaida, the hometown of Peter, Andrew and Philip; a 2022 mosaic there invokes Saint Peter. Another team argues Bethsaida is the hill of et-Tell, about 2 km inland. The question is still debated.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-1-320/",
+     "title": "BiblePlaces Weekend Roundup (19 Dec 2026): boat graffiti in the Byzantine basilica at Bethsaida (el-Araj)",
+     "publisher": "BiblePlaces"
+    },
+    {
+     "type": "press",
+     "url": "https://www.haaretz.com/archaeology/2026-12-15/ty-article-magazine/early-christian-boat-graffiti-found-at-bethsaida-church/000001a2-7937-de8a-abe2-7937cbb10000",
+     "title": "Haaretz: Early Christian boat graffiti found at Bethsaida church (15 Dec 2026)",
+     "publisher": "Haaretz"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Bethsaida",
+     "title": "Overview: Bethsaida (el-Araj vs et-Tell, Willibald, 2022 mosaic inscription)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=John+1%3A44%3B+Mark+1%3A17%3B+Mark+8%3A22%3B+Luke+9%3A10%3B+Matthew+11%3A21&version=NIV",
+     "title": "John 1:44; Mark 1:17; Mark 8:22; Luke 9:10; Matthew 11:21",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "boats carved in the church of peter s hometown",
+   "film": "lost-town-of-peter",
+   "claim": "Two boats, one with a cast net, were reported carved into the wall of the Byzantine church at el-Araj on the Sea of Galilee (December 2026). The excavators identify el-Araj with Bethsaida, the hometown of Peter, Andrew and Philip; a 2022 mosaic there invokes Saint Peter. Another team argues Bethsaida is the hill of et-Tell, about 2 km inland. The question is still debated.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://www.bibleplaces.com/blog/2026/12/weekend-roundup-part-1-320/",
+     "title": "BiblePlaces Weekend Roundup (19 Dec 2026): boat graffiti in the Byzantine basilica at Bethsaida (el-Araj)",
+     "publisher": "BiblePlaces"
+    },
+    {
+     "type": "press",
+     "url": "https://www.haaretz.com/archaeology/2026-12-15/ty-article-magazine/early-christian-boat-graffiti-found-at-bethsaida-church/000001a2-7937-de8a-abe2-7937cbb10000",
+     "title": "Haaretz: Early Christian boat graffiti found at Bethsaida church (15 Dec 2026)",
+     "publisher": "Haaretz"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Bethsaida",
+     "title": "Overview: Bethsaida (el-Araj vs et-Tell, Willibald, 2022 mosaic inscription)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "primary",
+     "url": "https://www.biblegateway.com/passage/?search=John+1%3A44%3B+Mark+1%3A17%3B+Mark+8%3A22%3B+Luke+9%3A10%3B+Matthew+11%3A21&version=NIV",
+     "title": "John 1:44; Mark 1:17; Mark 8:22; Luke 9:10; Matthew 11:21",
+     "publisher": "The Bible"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "ai searched 4 000 year old letters",
+   "film_id": "ai-lost-cities",
+   "duration": "3 MIN",
+   "claim": "Researchers at Bilkent University trained a graph neural network on Old Assyrian trade records from Kültepe (Kanesh), about 1950 to 1750 BC, to predict the locations of 10 lost Bronze Age cities in Anatolia (npj Heritage Science, 2026). Average error fell from about 116 to 94 km, but not significantly in a stricter test, and the guess for Zalpa is over 200 km from historians' estimates. The authors call the results promising, not definitive.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://arkeonews.net/ai-identifies-possible-locations-of-ten-lost-bronze-age-cities-in-anatolia-using-4000-year-old-assyrian-tablets/",
+     "title": "Arkeonews: AI identifies possible locations of ten lost Bronze Age cities in Anatolia (Dec 2026)",
+     "publisher": "Arkeonews"
+    },
+    {
+     "type": "paper",
+     "url": "https://ogsmysterylab.github.io",
+     "title": "Study: A. Bümen and A. Şen, npj Heritage Science (2026)",
+     "publisher": "Study"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe",
+     "title": "Overview: Kültepe (Kanesh)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Zalpa",
+     "title": "Overview: Zalpa and the legend of the Queen of Kanesh",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "ai is hunting for 10 lost cities",
+   "film": "ai-lost-cities",
+   "claim": "Researchers at Bilkent University trained a graph neural network on Old Assyrian trade records from Kültepe (Kanesh), about 1950 to 1750 BC, to predict the locations of 10 lost Bronze Age cities in Anatolia (npj Heritage Science, 2026). Average error fell from about 116 to 94 km, but not significantly in a stricter test, and the guess for Zalpa is over 200 km from historians' estimates. The authors call the results promising, not definitive.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://arkeonews.net/ai-identifies-possible-locations-of-ten-lost-bronze-age-cities-in-anatolia-using-4000-year-old-assyrian-tablets/",
+     "title": "Arkeonews: AI identifies possible locations of ten lost Bronze Age cities in Anatolia (Dec 2026)",
+     "publisher": "Arkeonews"
+    },
+    {
+     "type": "paper",
+     "url": "https://ogsmysterylab.github.io",
+     "title": "Study: A. Bümen and A. Şen, npj Heritage Science (2026)",
+     "publisher": "Study"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe",
+     "title": "Overview: Kültepe (Kanesh)",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Zalpa",
+     "title": "Overview: Zalpa and the legend of the Queen of Kanesh",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "a bridge under water were humans on mallorca",
+   "film_id": "bridge-under-water",
+   "duration": "3 MIN",
+   "claim": "A stone bridge 8.62 m long lies submerged in Genovesa Cave on Mallorca. A 2024 study dated mineral crusts at an old water level to about 5,500 years ago and proposed construction 6,000 to 5,600 years ago, earlier than the usual human arrival around 2600 to 2300 BC. A December 2026 reply argues the 'bathtub ring' may be staining; the original team rejects this. The bridge itself has not been dated directly.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://arkeonews.net/mallorcas-mysterious-prehistoric-bridge-beneath-the-water-sparks-debate-over-the-islands-first-humans/",
+     "title": "Arkeonews: Mallorca's mysterious prehistoric bridge beneath the water sparks debate (23 Dec 2026)",
+     "publisher": "Arkeonews"
+    },
+    {
+     "type": "paper",
+     "url": "https://ogsmysterylab.github.io",
+     "title": "Study: Onac et al. 2024, Communications Earth & Environment",
+     "publisher": "Study"
+    },
+    {
+     "type": "paper",
+     "url": "https://ogsmysterylab.github.io",
+     "title": "Reply: Valenzuela, Fumás and Alcover 2026, Communications Earth & Environment",
+     "publisher": "Study"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Myotragus",
+     "title": "Overview: Myotragus",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Talaiotic_culture",
+     "title": "Overview: Talaiotic culture",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "images",
+     "url": "https://commons.wikimedia.org",
+     "title": "Photos and video: Wikimedia Commons, Pexels",
+     "publisher": "Wikimedia Commons / Pexels"
+    }
+   ]
+  },
+  {
+   "match": "the bridge under water",
+   "film": "bridge-under-water",
+   "claim": "A stone bridge 8.62 m long lies submerged in Genovesa Cave on Mallorca. A 2024 study dated mineral crusts at an old water level to about 5,500 years ago and proposed construction 6,000 to 5,600 years ago, earlier than the usual human arrival around 2600 to 2300 BC. A December 2026 reply argues the 'bathtub ring' may be staining; the original team rejects this. The bridge itself has not been dated directly.",
+   "sources": [
+    {
+     "type": "press",
+     "url": "https://arkeonews.net/mallorcas-mysterious-prehistoric-bridge-beneath-the-water-sparks-debate-over-the-islands-first-humans/",
+     "title": "Arkeonews: Mallorca's mysterious prehistoric bridge beneath the water sparks debate (23 Dec 2026)",
+     "publisher": "Arkeonews"
+    },
+    {
+     "type": "paper",
+     "url": "https://ogsmysterylab.github.io",
+     "title": "Study: Onac et al. 2024, Communications Earth & Environment",
+     "publisher": "Study"
+    },
+    {
+     "type": "paper",
+     "url": "https://ogsmysterylab.github.io",
+     "title": "Reply: Valenzuela, Fumás and Alcover 2026, Communications Earth & Environment",
+     "publisher": "Study"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Myotragus",
+     "title": "Overview: Myotragus",
+     "publisher": "Wikipedia"
+    },
+    {
+     "type": "reference",
+     "url": "https://en.wikipedia.org/wiki/Talaiotic_culture",
+     "title": "Overview: Talaiotic culture",
      "publisher": "Wikipedia"
     },
     {
